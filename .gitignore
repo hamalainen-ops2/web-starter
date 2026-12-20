@@ -1,0 +1,7 @@
+# web-starter (hamalainen-ops2) local ignores
+node_modules/
+dist/
+.DS_Store
+*.log
+build/
+.env.local
