@@ -1,0 +1,9 @@
+/* web-starter (hamalainen-ops2): Small helper utilities collected over time. */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
